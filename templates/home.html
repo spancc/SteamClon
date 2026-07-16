@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Головна | Steam Community</title>
+    <style>
+        body { font-family: "Motiva Sans", Sans-serif, Arial, Helvetica; background: #1b2838; margin: 0; padding: 0; color: #c7d5e0; }
+        nav { background: #171a21; padding: 20px 0; text-align: center; box-shadow: 0 4px 10px rgba(0,0,0,0.4); }
+        nav a { color: #b8b6b4; text-decoration: none; margin: 0 20px; font-size: 15px; font-weight: bold; text-transform: uppercase; letter-spacing: 1px; transition: color 0.2s; }
+        nav a:hover, nav a.active { color: #ffffff; text-shadow: 0 0 5px rgba(255,255,255,0.4); }
+        .container { max-width: 950px; margin: 40px auto; background: rgba(23, 26, 33, 0.8); padding: 40px; border-radius: 4px; box-shadow: 0 0 20px rgba(0,0,0,0.6); border: 1px solid #2a475e; }
+        h1 { color: #66c0f4; font-size: 32px; font-weight: normal; margin-bottom: 20px; }
+        p { color: #8f98a0; font-size: 16px; line-height: 1.6; }
+        .steam-box { background: #2a475e; padding: 20px; border-radius: 4px; margin-top: 30px; border: 1px solid #3b6484; }
+        .steam-box p { color: #fff; margin: 5px 0; font-size: 15px; }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <a href="/" class="active">Крамниця</a>
+        <a href="/login">Вхід</a>
+        <a href="/registration">Реєстрація</a>
+        <a href="/profile">Спільнота (Акаунт)</a>
+    </nav>
+
+    <div class="container">
+        <h1>Ласкаво просимо до ігрового центру</h1>
+        <p>Це головна сторінка вашої платформи. Тепер меню, профілі та навігація стилізовані під інтерфейс легендарного Steam. Переходь у вкладку Спільнота, щоб побачити свій ігровий профіль.</p>
+
+        <div class="steam-box">
+            <p><b>Поточна сесія:</b> <span style="color: #66c0f4;">{{ user_name }}</span></p>
+            <p><b>Рандомний Ключ активації:</b> <span style="color: #a34bb8; font-weight: bold;">STEAM-KEY-X{{ number }}</span></p>
+        </div>
+    </div>
+
+</body>
+</html>
